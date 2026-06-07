@@ -1,0 +1,115 @@
+@import url("https://rsms.me/inter/inter.css");
+html {
+  font-family: "Inter", sans-serif;
+}
+@supports (font-variation-settings: normal) {
+  html {
+    font-family: "Inter var", sans-serif;
+  }
+}
+
+body {
+  font-family: "Inter", Verdana, Geneva, Tahoma, sans-serif;
+  background-color: hsl(118, 90%, 94%);
+  display: grid;
+}
+
+section {
+  padding: 1em;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+h2,
+h3,
+h4,
+h5 {
+  color: hsl(160, 100%, 40%);
+}
+
+h2 {
+  font-size: 1.6em;
+  font-weight: 900;
+}
+
+h3 {
+  font-size: 1.3em;
+  font-weight: 700;
+}
+
+h5,
+h4 {
+  font-size: 1em;
+  font-weight: 500;
+}
+
+section a,
+section a,
+section a:visited {
+  text-decoration: none;
+}
+
+blockquote,
+p,
+h6 {
+  color: hsl(200, 100%, 30%);
+}
+
+section a,
+section a:hover,
+section a:visited,
+blockquote,
+p,
+h6 {
+  font-size: 1em;
+  font-weight: 300;
+  line-height: 1.3em;
+}
+
+section a,
+section a:hover,
+section a:visited {
+  padding: 0.3em 0.5em;
+  color: white;
+}
+
+section a {
+  background-color: hsl(160, 100%, 40%);
+}
+
+section a:hover {
+  background-color: hsl(200, 100%, 30%);
+}
+
+blockquote {
+  font-family: "Courier New", Courier, monospace;
+}
+
+aside,
+article {
+  margin: 0.6em;
+}
+
+aside {
+  grid-area: 1 / 1 / 2 / 3;
+  padding-bottom: 1em;
+  width: 45%;
+}
+
+article {
+  padding: 0 1.4em;
+  border: 10px solid white;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+footer p,
+footer p:visited {
+  font-size: 0.8em;
+  margin: 0;
+  padding: 0.2em;
+  color: hsl(200, 100%, 30%);
+}
